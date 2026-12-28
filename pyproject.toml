@@ -1,0 +1,56 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "turnquota"
+version = "0.1.0"
+description = "Two-sided logical-turn budget checker for LangChain/LangGraph agents across human approval pauses"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+license = "Apache-2.0"
+authors = [{ name = "turnquota contributors" }]
+keywords = ["agents", "langchain", "langgraph", "human-in-the-loop", "budget", "middleware"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Developers",
+  "Programming Language :: Python :: 3.12",
+]
+dependencies = [
+  "langchain==1.7.0",
+  "langchain-core==1.9.5",
+  "langgraph==1.3.3",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.3,<10",
+  "ruff>=0.8,<1",
+]
+
+[project.scripts]
+turnquota = "turnquota.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/openbenchwork/turnquota"
+Repository = "https://github.com/openbenchwork/turnquota"
+Issues = "https://github.com/openbenchwork/turnquota/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/turnquota"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+markers = [
+  "live: executes real pinned LangChain/LangGraph agents and middleware offline",
+]
+
+[tool.ruff]
+line-length = 110
+target-version = "py312"
+extend-exclude = [".runtime", ".venv", "reports", "dist", "build"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W", "UP", "B"]
+ignore = ["E501"]

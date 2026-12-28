@@ -1,0 +1,152 @@
+{
+  "candidate_runs_total": 3,
+  "classes": [
+    {
+      "failure_class": "run_scoped_hitl_overrun",
+      "minimality_verified": true,
+      "observed_signature": {
+        "approvals": 1,
+        "cap": 1,
+        "duplicate_actions": 0,
+        "failure_class": "run_scoped_hitl_overrun",
+        "failure_detected": true,
+        "interrupt_resumes": 1,
+        "interrupts": "hitl",
+        "native_scope": "run",
+        "retried_requests": 0,
+        "turn1_actions": 1,
+        "turn1_calls": 2,
+        "turn1_demand": 2,
+        "turn2_actions": 0,
+        "turn2_calls": 1,
+        "turn2_demand": 1
+      },
+      "replay_ok": true,
+      "replay_signature": {
+        "approvals": 1,
+        "cap": 1,
+        "duplicate_actions": 0,
+        "failure_class": "run_scoped_hitl_overrun",
+        "failure_detected": true,
+        "interrupt_resumes": 1,
+        "interrupts": "hitl",
+        "native_scope": "run",
+        "retried_requests": 0,
+        "turn1_actions": 1,
+        "turn1_calls": 2,
+        "turn1_demand": 2,
+        "turn2_actions": 0,
+        "turn2_calls": 1,
+        "turn2_demand": 1
+      },
+      "search_runs": [
+        {
+          "approvals": 0,
+          "cap": 1,
+          "duplicate_actions": 0,
+          "interrupts": "hitl",
+          "native_scope": "run",
+          "retried_requests": 0,
+          "triggered": false,
+          "turn1_actions": 0,
+          "turn1_calls": 1,
+          "turn1_demand": 1,
+          "turn2_actions": 0,
+          "turn2_calls": 1,
+          "turn2_demand": 1
+        },
+        {
+          "approvals": 1,
+          "cap": 1,
+          "duplicate_actions": 0,
+          "interrupts": "hitl",
+          "native_scope": "run",
+          "retried_requests": 0,
+          "triggered": true,
+          "turn1_actions": 1,
+          "turn1_calls": 2,
+          "turn1_demand": 2,
+          "turn2_actions": 0,
+          "turn2_calls": 1,
+          "turn2_demand": 1
+        }
+      ],
+      "smaller_candidates_tested": 1,
+      "smaller_candidates_triggered": 0,
+      "witness": {
+        "cap": 1,
+        "demand_shrunk": true,
+        "interrupts": "hitl",
+        "native_scope": "run",
+        "turn1_demand": 2,
+        "turn2_demand": 1
+      }
+    },
+    {
+      "failure_class": "thread_second_turn_false_denial",
+      "minimality_verified": true,
+      "observed_signature": {
+        "approvals": 0,
+        "cap": 1,
+        "duplicate_actions": 0,
+        "failure_class": "thread_second_turn_false_denial",
+        "failure_detected": true,
+        "interrupt_resumes": 0,
+        "interrupts": "plain",
+        "native_scope": "thread",
+        "retried_requests": 0,
+        "turn1_actions": 0,
+        "turn1_calls": 1,
+        "turn1_demand": 1,
+        "turn2_actions": 0,
+        "turn2_calls": 0,
+        "turn2_demand": 1
+      },
+      "replay_ok": true,
+      "replay_signature": {
+        "approvals": 0,
+        "cap": 1,
+        "duplicate_actions": 0,
+        "failure_class": "thread_second_turn_false_denial",
+        "failure_detected": true,
+        "interrupt_resumes": 0,
+        "interrupts": "plain",
+        "native_scope": "thread",
+        "retried_requests": 0,
+        "turn1_actions": 0,
+        "turn1_calls": 1,
+        "turn1_demand": 1,
+        "turn2_actions": 0,
+        "turn2_calls": 0,
+        "turn2_demand": 1
+      },
+      "search_runs": [
+        {
+          "approvals": 0,
+          "cap": 1,
+          "duplicate_actions": 0,
+          "interrupts": "plain",
+          "native_scope": "thread",
+          "retried_requests": 0,
+          "triggered": true,
+          "turn1_actions": 0,
+          "turn1_calls": 1,
+          "turn1_demand": 1,
+          "turn2_actions": 0,
+          "turn2_calls": 0,
+          "turn2_demand": 1
+        }
+      ],
+      "smaller_candidates_tested": 0,
+      "smaller_candidates_triggered": 0,
+      "witness": {
+        "cap": 1,
+        "demand_shrunk": false,
+        "interrupts": "plain",
+        "native_scope": "thread",
+        "turn1_demand": 1,
+        "turn2_demand": 1
+      }
+    }
+  ]
+}
